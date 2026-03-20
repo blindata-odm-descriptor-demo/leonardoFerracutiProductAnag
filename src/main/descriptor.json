@@ -1,0 +1,19 @@
+{
+  "dataProductDescriptor" : "1.0.0",
+  "info" : {
+    "fullyQualifiedName" : "urn:dpds:crifPlayground:dataproducts:leonardoFerracutiProductAnag:1",
+    "domain" : "leonardoferracutiRetail",
+    "name" : "leonardoFerracutiProductAnag",
+    "displayName" : "Leonardo Ferracuti Product Anag",
+    "description" : "Data Product that manages product master data",
+    "version" : "1.0.0",
+    "owner" : {
+      "id" : "l.ferracuti@crif.com",
+      "name" : "Leonardo Ferracuti"
+    }
+  },
+  "interfaceComponents" : {
+    "inputPorts" : [ ],
+    "outputPorts" : [ ]
+  }
+}
